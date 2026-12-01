@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 9 - Ashi Garg (2610991013)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ==================== EXPERIMENT 9: PAGE 1 (TOTAL PAGE 18) ==================== -->
+    <div class="page">
+        <div class="experiment-wrapper">
+            <!-- Centered Header -->
+            <h2 class="text-center exp-title">Experiment No. 9.</h2>
+            
+            <!-- Exact Aim -->
+            <p class="exp-aim">
+                <strong>Aim:</strong> Design a responsive 3-column website layout using CSS Float and clear properties to arrange structural divisions side-by-side.
+            </p>
+
+            <!-- Execution Steps -->
+            <div class="section-block">
+                <p class="section-heading"><strong>1. Operating Steps for Float Layout Architecture:</strong></p>
+                <ul class="steps-list">
+                    <li><strong>Step 1:</strong> Prepare a parent container containing three separate structural child <code>&lt;div&gt;</code> blocks inside the document body.</li>
+                    <li><strong>Step 2:</strong> Declare relative widths using percentage scaling (e.g., 25%, 48%, and 25%) so columns scale dynamically with browser size adjustments.</li>
+                    <li><strong>Step 3:</strong> Direct columns side-by-side by applying the <code>float: left;</code> rule to all three child divisions.</li>
+                    <li><strong>Step 4:</strong> Apply a standard clearfix hack to the parent block using the CSS <code>::after</code> pseudo-element and <code>clear: both;</code> properties to contain child floats.</li>
+                    <li><strong>Step 5:</strong> Reset float alignment rules entirely before writing the bottom footer by applying an explicit <code>clear: both;</code> style.</li>
+                </ul>
+            </div>
+            
+            <!-- Program Section -->
+            <div class="section-block" style="margin-bottom: 0;">
+                <p class="section-heading"><strong>2. Program (layout.html):</strong></p>
+                <pre class="code-display"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;title&gt;CSS Float Layout&lt;/title&gt;
+    &lt;style&gt;
+        .column-left {
+            float: left;
+            width: 25%;
+            min-height: 200px;
+            background-color: #f7fafc;
+        }
+        .column-center {
+            float: left;
+            width: 50%;
+            min-height: 200px;
+        }
+        .column-right {
+            float: left;
+            width: 25%;
+            min-height: 200px;
+            background-color: #f7fafc;
+        }
+        .footer-clear {
+            clear: both;
+            text-align: center;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="column-left"&gt;Navigation Sidebar&lt;/div&gt;
+    &lt;div class="column-center"&gt;Main Article Content&lt;/div&gt;
+    &lt;div class="column-right"&gt;Information Sidebar&lt;/div&gt;
+    &lt;footer class="footer-clear"&gt;Bottom Footer&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+        </div>
+        
+        <!-- Page Footer for Page 18 -->
+        <div class="page-footer">
+            <span>Ashi Garg | Roll No: 2610991013</span>
+            <span>Page 18</span>
+        </div>
+    </div>
+
+    <!-- ==================== EXPERIMENT 9: PAGE 2 (TOTAL PAGE 19) ==================== -->
+    <div class="page">
+        <div class="experiment-wrapper">
+            <!-- Output Screenshot Section -->
+            <div class="section-block">
+                <p class="section-heading"><strong>3. Output Screenshot:</strong></p>
+                <div class="screenshot-space" style="border: none; min-height: auto; margin-bottom: 15px;">
+                    <img src="layout.png" alt="Experiment 9 Output Screenshot" style="max-width: 100%; height: auto; border: 1px solid #000000; display: block; margin: 0 auto;">
+                </div>
+            </div>
+
+            <!-- Conclusion Section (Clean Academic Text) -->
+            <div class="section-block" style="margin-bottom: 0;">
+                <p class="section-heading"><strong>4. Conclusion:</strong></p>
+                <p class="academic-text">
+                    Through this experiment, a responsive 3-column website layout was successfully designed and tested using CSS float principles. 
+                    Assigning percentage-based widths allowed the structural divisions to remain flexible, adapting automatically to horizontal browser scale adjustments. 
+                    The application of <code>float: left;</code> to consecutive columns successfully forced them to flow side-by-side instead of stacking vertically. 
+                    The experiment also highlighted the necessity of resetting floats; using the <code>clear: both;</code> property on both the parent container's pseudo-element and the bottom footer successfully restored standard vertical block flow, preventing layout overlap and demonstrating robust responsive coding practices.
+                </p>
+            </div>
+        </div>
+
+        <!-- Page Footer for Page 19 -->
+        <div class="page-footer">
+            <span>Ashi Garg | Roll No: 2610991013</span>
+            <span>Page 19</span>
+        </div>
+    </div>
+
+</body>
+</html>
