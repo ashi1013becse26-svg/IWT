@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 7 - Ashi Garg (2610991013)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ==================== EXPERIMENT 7: PAGE 1 (TOTAL PAGE 14) ==================== -->
+    <div class="page">
+        <div class="experiment-wrapper">
+            <!-- Centered Header -->
+            <h2 class="text-center exp-title">Experiment No. 7.</h2>
+            
+            <!-- Exact Aim -->
+            <p class="exp-aim">
+                <strong>Aim:</strong> Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+            </p>
+
+            <!-- Execution Steps Block -->
+            <div class="section-block">
+                <p class="section-heading"><strong>1. Operating Steps for HTML5 Form Validation:</strong></p>
+                <ul class="steps-list">
+                    <li><strong>Step 1:</strong> Access the form webpage and trigger submission with empty fields to verify the <code>required</code> attribute prompts.</li>
+                    <li><strong>Step 2:</strong> Input a single character in the Name field and click submit to trigger the browser's <code>minlength="3"</code> validation pop-up.</li>
+                    <li><strong>Step 3:</strong> Input a generic string without "@" or domain syntax in the Email field to test the native <code>type="email"</code> validator.</li>
+                    <li><strong>Step 4:</strong> Enter a non-numeric string or a value outside of 10 digits in the Roll Number field to test the regex <code>pattern="[0-9]{10}"</code> check.</li>
+                    <li><strong>Step 5:</strong> Test the age field using values below 17 and above 25 to verify the <code>min</code> and <code>max</code> attributes restriction.</li>
+                </ul>
+            </div>
+            
+            <!-- Program Section (Inside <pre><code>) -->
+            <div class="section-block" style="margin-bottom: 0;">
+                <p class="section-heading"><strong>2. Program (validated_register.html):</strong></p>
+                <pre class="code-display"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Secure Registration Portal&lt;/title&gt;
+&lt;/head&gt;
+&lt;body style="font-family: 'Times New Roman', Times, serif; padding: 20px;"&gt;
+
+    &lt;h2&gt;Validated Student Registration Form&lt;/h2&gt;
+    &lt;form action="#" method="post"&gt;
+        
+        &lt;!-- Text field requiring minimum of 3 characters --&gt;
+        &lt;label&gt;Full Name:&lt;/label&gt;
+        &lt;input type="text" name="fullname" required minlength="3" maxlength="30"&gt;&lt;br&gt;&lt;br&gt;
+
+        &lt;!-- Email field with built-in format integrity check --&gt;
+        &lt;label&gt;Official Email:&lt;/label&gt;
+        &lt;input type="email" name="email" required&gt;&lt;br&gt;&lt;br&gt;
+
+        &lt;!-- Pattern check requiring exactly 10 numeric digits --&gt;
+        &lt;label&gt;Roll No (10 Digits):&lt;/label&gt;
+        &lt;input type="text" name="rollno" required pattern="[0-9]{10}" title="Exactly 10 digits"&gt;&lt;br&gt;&lt;br&gt;
+
+        &lt;!-- Number field restricted between 17 and 25 --&gt;
+        &lt;label&gt;Age (17 to 25):&lt;/label&gt;
+        &lt;input type="number" name="age" required min="17" max="25"&gt;&lt;br&gt;&lt;br&gt;
+
+        &lt;!-- Password field requiring a minimum of 8 characters --&gt;
+        &lt;label&gt;Portal Password:&lt;/label&gt;
+        &lt;input type="password" name="password" required minlength="8"&gt;&lt;br&gt;&lt;br&gt;
+
+        &lt;button type="submit"&gt;Validate &amp;amp; Submit&lt;/button&gt;
+    &lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+        </div>
+        
+        <!-- Page Footer for Page 14 -->
+        <div class="page-footer">
+            <span>Ashi Garg | Roll No: 2610991013</span>
+            <span>Page 14</span>
+        </div>
+    </div>
+
+    <!-- ==================== EXPERIMENT 7: PAGE 2 (TOTAL PAGE 15) ==================== -->
+    <div class="page">
+        <div class="experiment-wrapper">
+            <!-- Output Screenshot Section -->
+            <div class="section-block">
+                <p class="section-heading"><strong>3. Output Screenshot:</strong></p>
+                <div class="screenshot-space" style="border: none; min-height: auto; margin-bottom: 15px;">
+                    <img src="validation.png" alt="Experiment 7 Output Screenshot" style="max-width: 100%; height: auto; border: 1px solid #000000; display: block; margin: 0 auto;">
+                </div>
+            </div>
+
+            <!-- Conclusion Section (Clean Academic Text) -->
+            <div class="section-block" style="margin-bottom: 0;">
+                <p class="section-heading"><strong>4. Conclusion:</strong></p>
+                <p class="academic-text">
+                    Through this experiment, client-side input constraint validations were successfully integrated into the student registration form using native HTML5 markup attributes. 
+                    Implementing attributes like <code>required</code>, <code>minlength</code>, <code>maxlength</code>, <code>min</code>, and <code>max</code> allowed the browser to handle essential form-field restrictions natively, preventing unnecessary HTTP requests to the server for basic invalid data checks. 
+                    Furthermore, the use of regular expression formatting inside the <code>pattern</code> attribute successfully validated structured strings such as a unique 10-digit roll number format. 
+                    This method of client-side validation significantly enhances overall application security and improves the end-user experience by providing immediate, real-time input error prompts.
+                </p>
+            </div>
+        </div>
+
+        <!-- Page Footer for Page 15 -->
+        <div class="page-footer">
+            <span>Ashi Garg | Roll No: 2610991013</span>
+            <span>Page 15</span>
+        </div>
+    </div>
+
+</body>
+</html>
