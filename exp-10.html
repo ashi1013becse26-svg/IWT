@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 10 - Ashi Garg (2610991013)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ==================== EXPERIMENT 10: PAGE 1 (TOTAL PAGE 20) ==================== -->
+    <div class="page">
+        <div class="experiment-wrapper">
+            <!-- Centered Header -->
+            <h2 class="text-center exp-title">Experiment No. 10.</h2>
+            
+            <!-- Exact Aim -->
+            <p class="exp-aim">
+                <strong>Aim:</strong> Design a website layout with a fixed header, a scrollable navigation sidebar, a central scrollable content block, and a fixed footer using CSS Positioning (position: fixed, relative, absolute).
+            </p>
+
+            <!-- Execution Steps -->
+            <div class="section-block">
+                <p class="section-heading"><strong>1. Operating Steps for CSS Positioning Layouts:</strong></p>
+                <ul class="steps-list">
+                    <li><strong>Step 1:</strong> Prepare a parent block configured with the <code>position: relative;</code> property to lock coordinate frameworks.</li>
+                    <li><strong>Step 2:</strong> Anchor the header to coordinates <code>top: 0; left: 0;</code> using the <code>position: absolute;</code> layout rule.</li>
+                    <li><strong>Step 3:</strong> Anchor the sidebar dock using <code>left: 0; top: 45px; bottom: 40px;</code> under absolute coordinates to leave spacing for headers and footers.</li>
+                    <li><strong>Step 4:</strong> Place the content division alongside the sidebar by setting its coordinates to <code>left: 25%; right: 0;</code> and adding <code>overflow-y: scroll;</code>.</li>
+                    <li><strong>Step 5:</strong> Force coordinate locks for the page footer at <code>bottom: 0; left: 0;</code> to verify complete system structural layout containment.</li>
+                </ul>
+            </div>
+            
+            <!-- Program Section -->
+            <div class="section-block" style="margin-bottom: 0;">
+                <p class="section-heading"><strong>2. Program (navigation_layout.html):</strong></p>
+                <pre class="code-display"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;title&gt;CSS Positioning Layout&lt;/title&gt;
+    &lt;style&gt;
+        .layout-area { position: relative; height: 320px; border: 1px solid #000; overflow: hidden; }
+        .fixed-header-sim { position: absolute; top: 0; left: 0; width: 100%; height: 45px; background: #1a365d; color: #fff; text-align: center; }
+        .absolute-sidebar { position: absolute; top: 45px; left: 0; width: 25%; bottom: 40px; background: #edf2f7; padding: 10px; }
+        .scrollable-content { position: absolute; top: 45px; left: 25%; right: 0; bottom: 40px; padding: 15px; overflow-y: scroll; background: #fff; }
+        .absolute-footer-sim { position: absolute; bottom: 0; left: 0; width: 100%; height: 40px; background: #1a365d; color: #fff; text-align: center; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="layout-area"&gt;
+        &lt;div class="fixed-header-sim"&gt;Portal Header&lt;/div&gt;
+        &lt;div class="absolute-sidebar"&gt;Menu Options&lt;/div&gt;
+        &lt;div class="scrollable-content"&gt;Scrollable Portal Feed content...&lt;/div&gt;
+        &lt;div class="absolute-footer-sim"&gt;System Footer&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+        </div>
+        
+        <div class="page-footer">
+            <span>Ashi Garg | Roll No: 2610991013</span>
+            <span>Page 20</span>
+        </div>
+    </div>
+
+    <!-- ==================== EXPERIMENT 10: PAGE 2 (TOTAL PAGE 21) ==================== -->
+    <div class="page">
+        <div class="experiment-wrapper">
+            <!-- Output Screenshot Section -->
+            <div class="section-block">
+                <p class="section-heading"><strong>3. Output Screenshot:</strong></p>
+                <div class="screenshot-space" style="border: none; min-height: auto; margin-bottom: 15px;">
+                    <img src="navlayout.png" alt="Experiment 10 Output Screenshot" style="max-width: 100%; height: auto; border: 1px solid #000000; display: block; margin: 0 auto;">
+                </div>
+            </div>
+
+            <!-- Conclusion Section -->
+            <div class="section-block" style="margin-bottom: 0;">
+                <p class="section-heading"><strong>4. Conclusion:</strong></p>
+                <p class="academic-text">
+                    Through this experiment, a modular web interface layout was successfully constructed and validated using CSS positioning properties. 
+                    Establishing a coordinate anchor framework with <code>position: relative</code> on the outer container locked all child coordinates programmatically. 
+                    Integrating <code>position: absolute</code> with top, bottom, left, and right properties allowed individual header, sidebar, footer, and article containers to align perfectly side-by-side without traditional display gaps. 
+                    Additionally, setting the central division to <code>overflow-y: scroll</code> preserved layout boundary grids while facilitating infinite text scrolling inside the portal block. 
+                    This establishes fundamental skills in custom dashboard layouts, bypassing standard document flow constraints cleanly.
+                </p>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>Ashi Garg | Roll No: 2610991013</span>
+            <span>Page 21</span>
+        </div>
+    </div>
+
+</body>
+</html>
