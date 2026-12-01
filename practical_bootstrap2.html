@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example 1: Grid and Typography</title>
+
+  <!-- Bootstrap CSS (From the CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+
+  <!-- "container" centres the content and adds space on both sides -->
+  <div class="container my-4">
+
+    <!-- 1. HEADINGS AND TEXT STYLES -->
+    <h1 class="display-5 text-primary text-center">Bootstrap Grid and Typography</h1>
+    <p class="lead text-center">Resize the browser window and watch the boxes move.</p>
+
+    <hr>
+
+    <h3>1. Text Utilities</h3>
+    <p class="text-start">This text is aligned to the left.</p>
+    <p class="text-center">This text is in the centre.</p>
+    <p class="text-end">This text is aligned to the right.</p>
+    <p class="fw-bold">Bold text</p>
+    <p class="fst-italic">Italic text</p>
+    <p class="text-uppercase">this text is shown in capital letters</p>
+
+    <h3 class="mt-4">2. Text and Background Colours</h3>
+    <p class="text-success">Success (green) text</p>
+    <p class="text-danger">Danger (red) text</p>
+    <p class="bg-warning p-2">Warning (yellow) background</p>
+    <p class="bg-dark text-white p-2">Dark background with white text</p>
+
+    <!-- 3. THE GRID SYSTEM: each row is divided into 12 parts -->
+    <h3 class="mt-4">3. Equal Columns</h3>
+    <!-- "col" shares the space equally. "g-2" adds a gap between columns -->
+    <div class="row g-2 text-center">
+      <div class="col"><div class="bg-primary text-white p-3">col</div></div>
+      <div class="col"><div class="bg-primary text-white p-3">col</div></div>
+      <div class="col"><div class="bg-primary text-white p-3">col</div></div>
+    </div>
+
+    <h3 class="mt-4">4. Columns with Different Widths</h3>
+    <!-- The numbers in one row add up to 12 (8 + 4 = 12) -->
+    <div class="row g-2 text-center">
+      <div class="col-8"><div class="bg-success text-white p-3">col-8</div></div>
+      <div class="col-4"><div class="bg-success text-white p-3">col-4</div></div>
+    </div>
+
+    <h3 class="mt-4">5. Responsive Columns</h3>
+    <!--
+      col-12  : full width on small screens (phones)
+      col-md-6: half width on medium screens (768px and above)
+      col-lg-3: quarter width on large screens (992px and above)
+    -->
+    <div class="row g-2 text-center">
+      <div class="col-12 col-md-6 col-lg-3"><div class="bg-info p-3">Box 1</div></div>
+      <div class="col-12 col-md-6 col-lg-3"><div class="bg-warning p-3">Box 2</div></div>
+      <div class="col-12 col-md-6 col-lg-3"><div class="bg-info p-3">Box 3</div></div>
+      <div class="col-12 col-md-6 col-lg-3"><div class="bg-warning p-3">Box 4</div></div>
+    </div>
+
+    <h3 class="mt-4">6. Spacing and Borders</h3>
+    <!-- m = margin, p = padding Sizes: 0 to 5 -->
+    <div class="border border-2 border-danger rounded p-4 mb-3">
+      This box has a red border, rounded corners and padding.
+    </div>
+    <div class="shadow p-4 rounded">
+      This box has a shadow.
+    </div>
+
+  </div>
+
+</body>
+</html>
