@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Experiment 1 - Ashi Garg (2610991013)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ==================== EXPERIMENT 1: PAGE 1 (TOTAL PAGE 2) ==================== -->
+<div class="page">
+<div class="experiment-wrapper">
+<!-- Centered Header -->
+<h2 class="text-center exp-title">Experiment No. 1.</h2>
+<!-- Exact Aim -->
+<p class="exp-aim">
+<strong>Aim:</strong> Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+</p>
+<!-- Theory Section -->
+<div class="section-block">
+<p class="section-heading"><strong>1. Client-Server Architecture Overview:</strong></p>
+<p class="academic-text">
+                    The web operates on a request-response model. The <strong>Client</strong> (a web browser like Google Chrome or Safari) initiates communication by packaging and sending an HTTP Request. The <strong>Server</strong> (a host machine hosting files) listens for incoming requests, handles the server-side logic, and sends back an HTTP Response carrying the resources (HTML, CSS, JS, images) alongside metadata and status codes.
+</p>
+</div>
+
+<!-- OS Specific Steps -->
+<div class="section-block">
+<p class="section-heading"><strong>2. Steps to Observe HTTP Traffic on Different Operating Systems:</strong></p>
+<p class="os-heading"><strong>Windows &amp; Linux:</strong></p>
+<ol class="steps-list">
+<li>Open Google Chrome or Microsoft Edge and load your test file.</li>
+<li>Press the <strong>F12</strong> key or use the shortcut <strong>Ctrl + Shift + I</strong> to open Developer Tools.</li>
+<li>Navigate to the <strong>Network</strong> tab at the top.</li>
+<li>Reload the page using <strong>Ctrl + R</strong> to record network activity.</li>
+<li>Click on the name <code>experiment1.html</code> to open the headers inspector.</li>
+</ol>
+
+<p class="os-heading"><strong>macOS (Apple Mac):</strong></p>
+<ol class="steps-list">
+<li>Open Google Chrome or Safari. (If using Safari, go to Safari Preferences &gt; Advanced and check "Show Develop menu").</li>
+<li>Press <strong>Cmd + Option + I</strong> to open Developer Tools.</li>
+<li>Click on the <strong>Network</strong> tab.</li>
+<li>Reload the webpage using <strong>Cmd + R</strong> to capture request packets.</li>
+<li>Click on the primary document to inspect its HTTP headers.</li>
+</ol>
+
+<!-- Sample Test File Code Block (Fully Escaped) -->
+<div class="section-block">
+<p class="section-heading"><strong>3. Sample HTML Test File Code:</strong></p>
+<pre class="code-display"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;title&gt;HTTP Request Demo&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Client-Server Test Page&lt;/h1&gt;
+&lt;p&gt;Open DevTools and refresh to inspect this document's HTTP headers.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+</div>
+</div>
+
+<!-- Page Footer for Page 1 -->
+<div class="page-footer">
+<span>Ashi Garg | Roll No: 2610991013</span>
+<span>Page 1</span>
+</div>
+</div>
+
+<!-- ==================== EXPERIMENT 1: PAGE 2 (TOTAL PAGE 3) ==================== -->
+<div class="page">
+<div class="experiment-wrapper">
+
+<!-- Output Screenshot Section -->
+<div class="section-block">
+    <p class="section-heading"><strong>4. Output Screenshot:</strong></p>
+    <div class="screenshot-space" style="border: none; min-height: auto; margin-bottom: 15px;">
+        <img src="statuscode.png" alt="Experiment 1 Output Screenshot" style="max-width: 100%; height: auto; border: 1px solid #000000; display: block; margin: 0 auto;">
+    </div>
+</div>
+
+<!-- Inline Network Observation Box -->
+<div class="section-block">
+<div style="border: 1px solid #000000; padding: 12px; font-style: italic; background-color: #fafafa; font-size: 13.5px; line-height: 1.45;">
+<strong>Network Analysis Observation:</strong><br>
+                    The captured DevTools Network log shows the request-response cycle for <code>experiment1.html</code>. 
+                    The browser (Client) successfully dispatched an HTTP <strong>GET</strong> request to the local host server. 
+                    The server processed the request and responded with an HTTP status of <strong>304 Not Modified</strong> (or <strong>200 OK</strong>), 
+                    verifying a successful connection. This indicates that the client-server handshake was completed successfully, 
+                    and the webpage content was delivered efficiently from the cache memory, optimizing bandwidth and rendering speed.
+</div>
+</div>
+
+<!-- HTTP Status Codes Explanation -->
+<div class="section-block">
+<p class="section-heading"><strong>5. HTTP Status Codes Explained:</strong></p>
+<p class="academic-text" style="margin-bottom: 8px;">
+                    HTTP status codes are returned by servers to denote whether a specific HTTP request was successfully completed.
+</p>
+<ul class="steps-list" style="margin-bottom: 0;">
+<li><strong>1xx (Informational):</strong> Request received, continuing process (e.g., <code>100 Continue</code>).</li>
+<li><strong>2xx (Successful):</strong> The action was successfully received, understood, and accepted (e.g., <code>200 OK</code>).</li>
+<li><strong>3xx (Redirection):</strong> Further action must be taken in order to complete the request (e.g., <code>301 Moved Permanently</code>).</li>
+<li><strong>4xx (Client Error):</strong> The request contains bad syntax or cannot be fulfilled (e.g., <code>404 Not Found</code>, <code>400 Bad Request</code>).</li>
+<li><strong>5xx (Server Error):</strong> The server failed to fulfill an apparently valid request (e.g., <code>500 Internal Server Error</code>).</li>
+</ul>
+</div>
+</div>
+
+<!-- Page Footer for Page 2 -->
+<div class="page-footer">
+<span>Ashi Garg | Roll No: 2610991013</span>
+<span>Page 2</span>
+</div>
+</div>
+
+</body>
+</html>
