@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 12 - Ashi Garg (2610991013)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ==================== EXPERIMENT 12: PAGE 1 (TOTAL PAGE 24) ==================== -->
+    <div class="page">
+        <div class="experiment-wrapper">
+            <!-- Centered Header -->
+            <h2 class="text-center exp-title">Experiment No. 12.</h2>
+            
+            <!-- Exact Aim -->
+            <p class="exp-aim">
+                <strong>Aim:</strong> Design an online student academic certificate using advanced CSS background properties, border images/designs, and custom box margins/paddings.
+            </p>
+
+            <!-- Execution Steps -->
+            <div class="section-block">
+                <p class="section-heading"><strong>1. Operating Steps for Certificate Box Modeling:</strong></p>
+                <ul class="steps-list">
+                    <li><strong>Step 1:</strong> Structure the outer framing of the certificate using double borders (<code>border: 10px double;</code>) to represent academic framing.</li>
+                    <li><strong>Step 2:</strong> Configure background aesthetics using <code>background-color</code> and complex radial gradients (<code>radial-gradient</code>) to overlay dot-grid patterns.</li>
+                    <li><strong>Step 3:</strong> Apply precise box paddings (<code>padding: 30px;</code>) to isolate text details from the double border layout.</li>
+                    <li><strong>Step 4:</strong> Highlight the recipient's identity by applying custom bottom borders (<code>border-bottom: 2px solid;</code>) to act as signature alignment lines.</li>
+                    <li><strong>Step 5:</strong> Arrange faculty signatures and academic stamps side-by-side using horizontal flex distributions (<code>display: flex; justify-content: space-between;</code>).</li>
+                </ul>
+            </div>
+            
+            <!-- Program Section -->
+            <div class="section-block" style="margin-bottom: 0;">
+                <p class="section-heading"><strong>2. Program (certificate.html):</strong></p>
+                <pre class="code-display"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;title&gt;Academic Certificate&lt;/title&gt;
+    &lt;style&gt;
+        .certificate-container {
+            border: 10px double #1a365d;
+            padding: 30px;
+            margin: 20px auto;
+            text-align: center;
+            background-color: #fcfbf7;
+            background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .certificate-title { font-size: 32px; color: #1a365d; text-transform: uppercase; }
+        .cert-recipient { font-size: 24px; font-weight: bold; border-bottom: 2px solid #1a365d; display: inline-block; padding: 5px 25px; }
+        .cert-footer-row { display: flex; justify-content: space-between; margin-top: 30px; }
+        .signature-block { border-top: 1px solid #718096; width: 150px; font-size: 12px; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="certificate-container"&gt;
+        &lt;div class="certificate-title"&gt;Certificate of Merit&lt;/div&gt;
+        &lt;div class="cert-recipient"&gt;Ashi Garg&lt;/div&gt;
+        &lt;p&gt;for outstanding performance in Introduction to Web Technologies (26CSE0106).&lt;/p&gt;
+        &lt;div class="cert-footer-row"&gt;
+            &lt;div class="signature-block"&gt;Faculty Supervisor&lt;/div&gt;
+            &lt;div class="signature-block"&gt;Academic Seal&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+        </div>
+        
+        <div class="page-footer">
+            <span>Ashi Garg | Roll No: 2610991013</span>
+            <span>Page 24</span>
+        </div>
+    </div>
+
+    <!-- ==================== EXPERIMENT 12: PAGE 2 (TOTAL PAGE 25) ==================== -->
+    <div class="page">
+        <div class="experiment-wrapper">
+            <!-- Output Screenshot Section -->
+            <div class="section-block">
+                <p class="section-heading"><strong>3. Output Screenshot:</strong></p>
+                <div class="screenshot-space" style="border: none; min-height: auto; margin-bottom: 15px;">
+                    <img src="certificate.png" alt="Experiment 12 Output Screenshot" style="max-width: 100%; height: auto; border: 1px solid #000000; display: block; margin: 0 auto;">
+                </div>
+            </div>
+
+            <!-- Conclusion Section -->
+            <div class="section-block" style="margin-bottom: 0;">
+                <p class="section-heading"><strong>4. Conclusion:</strong></p>
+                <p class="academic-text">
+                    Through this experiment, a professional, standards-compliant academic award certificate webpage was successfully built and verified. 
+                    Integrating double borders (<code>border: double</code>) with precise custom box paddings successfully recreated traditional physical paper diploma layouts. 
+                    The application of a radial dot-grid gradient (<code>radial-gradient</code>) as a CSS background layout property demonstrated mastery over advanced background styling without relying on heavy raster background images. 
+                    Furthermore, applying relative positioning coordinates alongside modern flex box systems successfully kept seals, signatures, and descriptions mathematically aligned inside the certificate card, validating core capabilities in graphic interface styling.
+                </p>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>Ashi Garg | Roll No: 2610991013</span>
+            <span>Page 25</span>
+        </div>
+    </div>
+
+</body>
+</html>
